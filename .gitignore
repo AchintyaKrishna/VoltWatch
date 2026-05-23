@@ -1,0 +1,24 @@
+# Xcode
+
+DerivedData/
+build/
+
+# User settings
+
+xcuserdata/
+*.xcuserstate
+
+# macOS
+
+.DS_Store
+
+# Swift Package Manager
+
+.build/
+
+# Fastlane
+
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/
+fastlane/test_output/
